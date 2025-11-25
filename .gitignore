@@ -24,14 +24,34 @@
 .DS_Store
 *.pem
 
+# editor & IDE
+/.vscode/
+.idea/
+
+# cache
+/.cache/
+.sass-cache/
+
+# logs
+logs/
+*.log
+
+# pnpm and npm stores
+.pnpm-store/
+
+# turbo or other monorepo caches
+.turbo/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files (keep these local/private; use .env.example to show template)
+.env
+.env.local
+.env.*.local
 
 # vercel
 .vercel
