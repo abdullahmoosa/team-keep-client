@@ -9,7 +9,7 @@ const HomePage = async () => {
     redirect('/projects');
   }
   else {
-    redirect('/auth/sign-in');
+    redirect('/sign-in');
   }
 }
 
